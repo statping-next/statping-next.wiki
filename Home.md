@@ -1,43 +1,10 @@
-<p align="center">
-<img width="60%" src="https://raw.githubusercontent.com/statping-ng/statping-ng/dev/frontend/public/img/banner.png" alt="Statping-ng">
-<img width="70%" src="https://statping-ng.github.io/assets/external/statupsiterun.gif">
-</p>
+# Statping NEXT - Status Page & Monitoring Server
 
-<p align="center">
-<img alt="Release Version" src="https://img.shields.io/github/v/release/statping-ng/statping-ng?color=success&style=flat-square" />
-<img alt="Release Date" src="https://img.shields.io/github/release-date/statping-ng/statping-ng?style=flat-square&color=success" />
-<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/adamboutcher/statping-ng?style=flat-square" />
-<a href="https://github.com/statping-ng/statping-ng/issues"><img src="https://img.shields.io/github/issues/statping-ng/statping-ng?style=flat-square"></a>
-</p>
+![Logo Image](https://raw.githubusercontent.com/statping-next/statping-next/master/frontend/public/img/default-logo.svg)
 
-This fork of statping is to pickup where the development left off on the original.
+Statping NEXT is a drop-in replacement for [statping-ng](https://github.com/statping-ng/statping-ng). It was concieved after the author desired several changes to the project, that were likely not ever to be implemented, both due to their opinionated nature and due to a seeming stall in that project's development.
 
-# Docker
-View the [Docker Wiki](https://github.com/statping-ng/statping-ng/wiki/Docker) for more information and advanced usage.
-```sh
-docker run -it -p 8080:8080 adamboutcher/statping-ng
-```
-or
-```sh
-docker run -it -p 8080:8080 quay.io/statping-ng/statping-ng
-```
+We provide no precompiled images at this time. Use the `Makefile` to reference how to build Statping NEXT, or use `make binary` for a Linux binary compatible with your current architecture.
 
-# MacOSX
-View the [Mac Wiki](https://github.com/statping-ng/statping-ng/wiki/Mac) for more information and other methods.
-```sh
-brew tap statping/statping
-brew install statping
-```
+The remainder of this Wiki is provided for posterity and is a direct clone of the original statping-ng wiki with no other changes. You may find some contents helpful for advanced usage, but most of it is obsolete.
 
-# Linux
-View the [Linux Wiki](https://github.com/statping-ng/statping-ng/wiki/Linux) for more information and other methods.
-```sh
-curl -o- -L https://raw.githubusercontent.com/statping-ng/statping-ng/stable/install.sh | bash
-```
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/statping-ng) 
-```sh
-snap install statping-ng
-```
-
-# Windows
-Download the [latest version](https://github.com/statping-ng/statping-ng/releases/latest) as an `.exe` from [Releases](https://github.com/statping-ng/statping-ng/releases/latest). View the [Windows Wiki](https://github.com/statping-ng/statping-ng/wiki/Windows) for more information and other methods.
